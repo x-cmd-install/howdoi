@@ -1,10 +1,3 @@
-- repo: homebrew
-  srcname: howdoi
-  visiblename: howdoi
-  version: 2.0.20
-  origversion: null
-  status: newest
-  summary: Instant coding answers via the command-line
 - repo: aur
   srcname: howdoi
   binname: howdoi
@@ -94,6 +87,13 @@
     - MIT
   categories:
     - dev-util
+- repo: homebrew
+  srcname: howdoi
+  visiblename: howdoi
+  version: 2.0.20
+  origversion: null
+  status: newest
+  summary: Instant coding answers via the command-line
 - repo: liguros_stable
   srcname: dev-util/howdoi
   visiblename: dev-util/howdoi
@@ -136,19 +136,6 @@
     - devel
 - repo: pardus_21
   subrepo: main
-  srcname: howdoi
-  binnames:
-    - howdoi
-  visiblename: howdoi
-  version: 1.1.9
-  origversion: 1.1.9-1
-  status: outdated
-  maintainers:
-    - lucas.moura128@gmail.com
-  categories:
-    - misc
-- repo: pureos_amber
-  subrepo: amber/main
   srcname: howdoi
   binnames:
     - howdoi
