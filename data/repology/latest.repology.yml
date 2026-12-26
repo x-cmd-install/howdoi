@@ -1,16 +1,4 @@
 - repo: aur
-  srcname: howdoi
-  binname: howdoi
-  visiblename: howdoi
-  version: 2.0.20
-  origversion: 2.0.20-2
-  status: newest
-  summary: Instant coding answers via the command line
-  maintainers:
-    - flipee@aur
-  licenses:
-    - MIT
-- repo: aur
   srcname: howdoi-git
   binname: howdoi-git
   visiblename: howdoi-git
@@ -20,6 +8,18 @@
   summary: Instant coding answers via the command line.
   maintainers:
     - yuanji@aur
+  licenses:
+    - MIT
+- repo: aur
+  srcname: howdoi
+  binname: howdoi
+  visiblename: howdoi
+  version: 2.0.20
+  origversion: 2.0.20-2
+  status: newest
+  summary: Instant coding answers via the command line
+  maintainers:
+    - flipee@aur
   licenses:
     - MIT
 - repo: debian_11
@@ -324,3 +324,27 @@
     - tille@debian.org
   categories:
     - universe/misc
+- repo: vaur
+  srcname: howdoi
+  binname: howdoi
+  visiblename: howdoi
+  version: 2.0.20
+  origversion: 2.0.20-2
+  status: newest
+  summary: Instant coding answers via the command line
+  maintainers:
+    - flipee@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: howdoi-git
+  binname: howdoi-git
+  visiblename: howdoi-git
+  version: 1.1.14.329.807894b
+  origversion: 1.1.14.329.807894b-1
+  status: rolling
+  summary: Instant coding answers via the command line.
+  maintainers:
+    - yuanji@aur
+  licenses:
+    - MIT
